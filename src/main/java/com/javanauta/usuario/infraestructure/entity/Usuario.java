@@ -1,12 +1,8 @@
 package com.javanauta.usuario.infraestructure.entity;
 
-import com.javanauta.aprendendospring.infraestructure.entity.Endereco;
-import com.javanauta.aprendendospring.infraestructure.entity.Telefone;
+
 import jakarta.persistence.*;
-import lombok.AllArgsConstructor;
-import lombok.Getter;
-import lombok.NoArgsConstructor;
-import lombok.Setter;
+import lombok.*;
 import org.jspecify.annotations.Nullable;
 import org.springframework.security.core.GrantedAuthority;
 import org.springframework.security.core.userdetails.UserDetails;
@@ -19,6 +15,7 @@ import java.util.List;
 @Setter
 @AllArgsConstructor
 @NoArgsConstructor
+@Builder
 // transformar o usuario em uma tabela SQL
 @Entity
 @Table(name = "usuario")
