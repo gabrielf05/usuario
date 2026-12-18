@@ -1,8 +1,7 @@
 package com.javanauta.usuario.infraestructure.security;
 
 
-import com.javanauta.aprendendospring.infraestructure.security.JwtRequestFilter;
-import com.javanauta.aprendendospring.infraestructure.security.JwtUtil;
+
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;

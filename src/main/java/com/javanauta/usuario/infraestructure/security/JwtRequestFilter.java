@@ -1,6 +1,6 @@
 package com.javanauta.usuario.infraestructure.security;
 
-import com.javanauta.aprendendospring.infraestructure.security.JwtUtil;
+import com.javanauta.usuario.infraestructure.security.JwtUtil;
 import jakarta.servlet.FilterChain;
 import jakarta.servlet.ServletException;
 import jakarta.servlet.http.HttpServletRequest;
